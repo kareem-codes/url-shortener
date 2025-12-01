@@ -1,0 +1,325 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "previous": "Previous",
+    "next": "Next",
+    "selectAll": "Select all",
+    "selected": "selected",
+    "clicks": "clicks",
+    "click": "click",
+    "or": "Or",
+    "appName": "Shortly",
+    "language": "Language",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "analytics": "Analytics",
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Log out",
+    "getStarted": "Get Started",
+    "features": "Features",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy"
+  },
+  "landing": {
+    "hero": {
+      "title": "Shorten Your Links,",
+      "subtitle": "Amplify Your Reach",
+      "description": "The most powerful URL shortener for modern businesses. Track clicks, analyze data, and manage your links with enterprise-grade analytics.",
+      "cta": "Start Free Trial",
+      "learnMore": "Learn More"
+    },
+    "features": {
+      "title": "Powerful Features",
+      "analytics": {
+        "title": "Advanced Analytics",
+        "description": "Deep insights into clicks, devices, browsers, geographic data, and referrers with beautiful charts"
+      },
+      "qrCode": {
+        "title": "QR Code Generation",
+        "description": "Instant QR codes for every link to bridge offline and online marketing campaigns"
+      },
+      "password": {
+        "title": "Password Protection",
+        "description": "Secure your links with optional password protection and expiration dates"
+      },
+      "bulk": {
+        "title": "Bulk Operations",
+        "description": "Manage multiple links at once with search, filter, sort, and bulk delete"
+      },
+      "limits": {
+        "title": "Click Limits",
+        "description": "Set maximum click limits for time-sensitive campaigns and promotions"
+      },
+      "slugs": {
+        "title": "Custom Slugs",
+        "description": "Create memorable, branded short links with custom slugs"
+      }
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "How many links can I create?",
+          "answer": "Free plan allows 50 links/month. Pro and Enterprise plans offer unlimited links."
+        },
+        {
+          "question": "Can I use custom domains?",
+          "answer": "Custom domains are available on Enterprise plans. Contact sales for more information."
+        },
+        {
+          "question": "How long do links last?",
+          "answer": "Links are permanent unless you set an expiration date or delete them manually."
+        },
+        {
+          "question": "Is my data secure?",
+          "answer": "Yes! We use industry-standard encryption and security practices to protect your data."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to get started?",
+      "description": "Join thousands of businesses using Shortly to manage their links.",
+      "button": "Start Free Trial"
+    },
+    "footer": {
+      "copyright": "All rights reserved",
+      "terms": "Terms of Service",
+      "privacy": "Privacy Policy",
+      "contact": "Contact"
+    }
+  },
+  "pricing": {
+    "title": "Simple, Transparent Pricing",
+    "perMonth": "/month",
+    "free": {
+      "title": "Free",
+      "description": "Perfect for getting started",
+      "price": "0",
+      "cta": "Get Started",
+      "features": [
+        "50 links per month",
+        "Basic analytics",
+        "QR codes"
+      ]
+    },
+    "pro": {
+      "title": "Pro",
+      "badge": "Most Popular",
+      "description": "For growing businesses",
+      "price": "29",
+      "cta": "Coming Soon",
+      "features": [
+        "Unlimited links",
+        "Advanced analytics",
+        "Custom slugs",
+        "Password protection",
+        "Link expiration"
+      ]
+    },
+    "enterprise": {
+      "title": "Enterprise",
+      "description": "For large organizations",
+      "price": "99",
+      "cta": "Coming Soon",
+      "features": [
+        "Everything in Pro",
+        "Custom domain",
+        "API access",
+        "Priority support",
+        "Team collaboration"
+      ]
+    }
+  },
+  "testimonials": {
+    "title": "Trusted by thousands",
+    "items": [
+      {
+        "quote": "Shortly has transformed how we manage our marketing campaigns. The analytics are incredible!",
+        "author": "Sarah Johnson",
+        "role": "Marketing Director, TechCorp"
+      },
+      {
+        "quote": "The QR code feature is perfect for our offline campaigns. Easy to use and very reliable.",
+        "author": "Michael Chen",
+        "role": "CEO, StartupXYZ"
+      },
+      {
+        "quote": "Best URL shortener we've used. The password protection feature is a game-changer.",
+        "author": "Emily Rodriguez",
+        "role": "Product Manager, SaasCo"
+      }
+    ]
+  },
+  "auth": {
+    "signIn": "Sign in to your account",
+    "signUp": "Create your account",
+    "signInButton": "Sign in",
+    "signUpButton": "Sign up",
+    "createAccount": "create a new account",
+    "createAccountTitle": "Create your account",
+    "signInExisting": "sign in to your existing account",
+    "email": "Email address",
+    "password": "Password",
+    "name": "Name",
+    "or": "Or"
+  },
+  "errors": {
+    "invalidCredentials": "Invalid email or password",
+    "generic": "An error occurred. Please try again."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "createNewLink": "Create New Link",
+    "totalLinks": "Total Links",
+    "totalClicks": "Total Clicks",
+    "last7Days": "Last 7 Days",
+    "activeShortUrls": "Active short URLs",
+    "allTimeVisits": "All-time visits",
+    "avgClicksPerLink": "Avg. {avgClicks} clicks/link",
+    "noLinksYet": "No links created yet",
+    "noLinksDescription": "Create your first short link to get started with analytics and tracking.",
+    "noLinksFound": "No links found",
+    "noLinksFoundDescription": "Try adjusting your search or filters to find what you're looking for.",
+    "clearFilters": "Clear filters",
+    "searchLinks": "Search links...",
+    "sortBy": "Sort by",
+    "newestFirst": "Newest first",
+    "oldestFirst": "Oldest first",
+    "mostClicks": "Most clicks",
+    "deleteSelected": "Delete {count} selected",
+    "page": "Page {current} of {total}"
+  },
+  "link": {
+    "createTitle": "Create Link",
+    "editTitle": "Edit Link",
+    "createDescription": "Enter the destination URL and customize your short link.",
+    "editDescription": "Update the destination URL or custom slug.",
+    "linkTitle": "Link Title",
+    "linkTitleRequired": "Title is required",
+    "linkTitlePlaceholder": "My Marketing Campaign",
+    "linkTitleHelp": "Give your link a memorable name",
+    "destinationUrl": "Destination URL",
+    "destinationUrlRequired": "Destination URL is required",
+    "destinationUrlInvalid": "Please enter a valid URL (e.g., https://example.com)",
+    "destinationUrlPlaceholder": "https://example.com/your-long-url",
+    "customSlug": "Custom Slug",
+    "customSlugOptional": "(optional)",
+    "customSlugRequired": "(required)",
+    "customSlugPlaceholder": "my-custom-link",
+    "customSlugHelp": "Leave empty for auto-generated slug",
+    "customSlugCurrent": "Current: /{slug}",
+    "customSlugInvalid": "Slug can only contain letters, numbers, hyphens, and underscores",
+    "showAdvanced": "Show advanced options",
+    "expirationDate": "Expiration Date",
+    "expirationDateHelp": "Link will expire after this date",
+    "expirationDateInvalid": "Expiration date must be in the future",
+    "passwordProtection": "Password Protection",
+    "passwordProtectionHelp": "Require password to access link",
+    "passwordPlaceholder": "Enter password",
+    "maxClicks": "Maximum Clicks",
+    "maxClicksHelp": "Link disabled after reaching this limit",
+    "maxClicksPlaceholder": "100",
+    "maxClicksInvalid": "Maximum clicks must be at least 1",
+    "creating": "Creating...",
+    "updating": "Updating...",
+    "createLink": "Create Link",
+    "updateLink": "Update Link",
+    "deleteLink": "Delete link",
+    "deleteConfirm": "Are you sure you want to delete this link?",
+    "deleteBulkConfirm": "Delete {count} selected links?",
+    "linkCreated": "Link created successfully!",
+    "linkCreatedDescription": "Your short link: {url}",
+    "linkUpdated": "Link updated successfully",
+    "linkDeleted": "Link deleted successfully",
+    "linksDeleted": "Deleted {count} links",
+    "linkCreateFailed": "Failed to create link",
+    "linkUpdateFailed": "Failed to update link",
+    "linkDeleteFailed": "Failed to delete link",
+    "linksCopied": "Link copied to clipboard!",
+    "visitLink": "Visit link",
+    "viewAnalytics": "View analytics",
+    "qrCode": "QR Code",
+    "qrCodeTitle": "QR Code for /{slug}",
+    "qrCodeDescription": "Scan to visit: {url}",
+    "copyToClipboard": "Copy to clipboard",
+    "protected": "Protected",
+    "expires": "Expires {date}",
+    "exp": "Exp {date}",
+    "clicksLimit": "{current}/{max} clicks",
+    "analyticsFor": "Analytics for /{slug}"
+  },
+  "password": {
+    "protected": "Password protected",
+    "addProtection": "Add password protection",
+    "removeProtection": "Remove Password Protection",
+    "updateProtection": "Update Password",
+    "currentlyProtected": "This link is currently password protected.",
+    "newPassword": "New Password",
+    "enterPassword": "Enter password",
+    "enterNewPassword": "Enter new password",
+    "updatePasswordHelp": "Enter a new password to update protection",
+    "addPasswordHelp": "Set a password to protect this link",
+    "removePassword": "Remove Password",
+    "addPassword": "Add Password",
+    "updatePassword": "Update Password",
+    "saving": "Saving...",
+    "protectionAdded": "Password protection updated",
+    "protectionRemoved": "Password protection removed",
+    "updateFailed": "Failed to update link",
+    "removeFailed": "Failed to remove password"
+  },
+  "analytics": {
+    "title": "Analytics",
+    "totalVisits": "Total Visits",
+    "uniqueVisitors": "Unique Visitors",
+    "avgPerDay": "Avg Per Day",
+    "topCountry": "Top Country",
+    "last7Days": "Last 7 days",
+    "last30Days": "Last 30 days",
+    "allTime": "All time",
+    "estimatedUnique": "Estimated unique",
+    "dailyAverage": "Daily average",
+    "visits": "visits",
+    "visitsOverTime": "Visits Over Time",
+    "devices": "Devices",
+    "topBrowsers": "Top Browsers",
+    "topReferrers": "Top Referrers",
+    "geoDistribution": "Geographic Distribution",
+    "recentVisits": "Recent Visits",
+    "timestamp": "Timestamp",
+    "device": "Device",
+    "browser": "Browser",
+    "country": "Country",
+    "referrer": "Referrer",
+    "noVisitsYet": "No visits yet",
+    "showing": "Showing {from} to {to} of {total} visits",
+    "exportCsv": "Export CSV",
+    "selectTimeRange": "Select time range",
+    "direct": "Direct",
+    "unknown": "Unknown",
+    "linkNotFound": "Link not found",
+    "linkNotFoundDescription": "This link doesn't exist or you don't have access to it.",
+    "naCountry": "N/A"
+  }
+}

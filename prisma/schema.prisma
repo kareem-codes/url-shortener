@@ -1,0 +1,50 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  name      String?
+  email     String   @unique
+  password  String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  links     Link[]
+}
+
+model Link {
+  id           String   @id @default(cuid())
+  title        String   @default("")
+  targetUrl    String   @db.Text
+  slug         String   @unique
+  userId       String
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  visits       Visit[]
+  expiresAt    DateTime?
+  password     String?
+  maxClicks    Int?
+  currentClicks Int     @default(0)
+
+  @@index([userId])
+}
+
+model Visit {
+  id        String   @id @default(cuid())
+  linkId    String
+  link      Link     @relation(fields: [linkId], references: [id], onDelete: Cascade)
+  timestamp DateTime @default(now())
+  device    String?
+  browser   String?
+  country   String?
+  referrer  String?
+  ip        String?
+
+  @@index([linkId])
+}

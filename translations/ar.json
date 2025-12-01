@@ -1,0 +1,325 @@
+{
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "success": "نجح",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "close": "إغلاق",
+    "copy": "نسخ",
+    "copied": "تم النسخ!",
+    "search": "بحث",
+    "filter": "تصفية",
+    "sort": "ترتيب",
+    "previous": "السابق",
+    "next": "التالي",
+    "selectAll": "تحديد الكل",
+    "selected": "محدد",
+    "clicks": "نقرات",
+    "click": "نقرة",
+    "or": "أو",
+    "appName": "شورتلي",
+    "language": "اللغة",
+    "theme": "المظهر",
+    "light": "فاتح",
+    "dark": "داكن",
+    "system": "النظام"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "dashboard": "لوحة التحكم",
+    "analytics": "التحليلات",
+    "login": "الدخول",
+    "signup": "انضمام",
+    "logout": "تسجيل الخروج",
+    "getStarted": "ابدأ الآن",
+    "features": "المميزات",
+    "pricing": "الأسعار",
+    "contact": "اتصل بنا",
+    "terms": "شروط الخدمة",
+    "privacy": "سياسة الخصوصية"
+  },
+  "landing": {
+    "hero": {
+      "title": "اختصر روابطك،",
+      "subtitle": "و وسّع انتشارك",
+      "description": "أقوى أداة لاختصار الروابط للشركات الحديثة. تتبع النقرات، حلل البيانات، وأدِر روابطك بتحليلات على مستوى المؤسسات.",
+      "cta": "ابدأ تجربة مجانية",
+      "learnMore": "اعرف المزيد"
+    },
+    "features": {
+      "title": "مميزات قوية",
+      "analytics": {
+        "title": "تحليلات متقدمة",
+        "description": "رؤى عميقة للنقرات، الأجهزة، المتصفحات، البيانات الجغرافية، والمُحيلين بمخططات جميلة"
+      },
+      "qrCode": {
+        "title": "إنشاء رمز QR",
+        "description": "أكواد QR فورية لكل رابط لربط الحملات التسويقية عبر الإنترنت وخارجها"
+      },
+      "password": {
+        "title": "حماية بكلمة مرور",
+        "description": "أمّن روابطك بحماية اختيارية بكلمة مرور وتواريخ انتهاء صلاحية"
+      },
+      "bulk": {
+        "title": "عمليات جماعية",
+        "description": "أدِر عدة روابط دفعة واحدة مع البحث، التصفية، الترتيب، والحذف الجماعي"
+      },
+      "limits": {
+        "title": "حدود النقرات",
+        "description": "حدد حد أقصى للنقرات للحملات والعروض الترويجية محدودة الوقت"
+      },
+      "slugs": {
+        "title": "روابط مخصصة",
+        "description": "أنشئ روابط قصيرة لا تُنسى وذات علامة تجارية بكلمات مخصصة"
+      }
+    },
+    "faq": {
+      "title": "الأسئلة الشائعة",
+      "items": [
+        {
+          "question": "كم عدد الروابط التي يمكنني إنشاؤها؟",
+          "answer": "الخطة المجانية تسمح بـ 50 رابط/شهر. خطط Pro و Enterprise توفر روابط غير محدودة."
+        },
+        {
+          "question": "هل يمكنني استخدام نطاقات مخصصة؟",
+          "answer": "النطاقات المخصصة متاحة في خطط المؤسسات. اتصل بالمبيعات لمزيد من المعلومات."
+        },
+        {
+          "question": "كم تدوم الروابط؟",
+          "answer": "الروابط دائمة ما لم تحدد تاريخ انتهاء أو تحذفها يدويًا."
+        },
+        {
+          "question": "هل بياناتي آمنة؟",
+          "answer": "نعم! نستخدم تشفير وممارسات أمان قياسية في الصناعة لحماية بياناتك."
+        }
+      ]
+    },
+    "cta": {
+      "title": "هل أنت مستعد للبدء؟",
+      "description": "انضم لآلاف الشركات التي تستخدم Shortly لإدارة روابطها.",
+      "button": "ابدأ تجربة مجانية"
+    },
+    "footer": {
+      "copyright": "جميع الحقوق محفوظة",
+      "terms": "شروط الخدمة",
+      "privacy": "سياسة الخصوصية",
+      "contact": "اتصل بنا"
+    }
+  },
+  "pricing": {
+    "title": "أسعار بسيطة وشفافة",
+    "perMonth": "/شهر",
+    "free": {
+      "title": "مجاني",
+      "description": "مثالي للبدء",
+      "price": "0",
+      "cta": "ابدأ الآن",
+      "features": [
+        "50 رابط شهريًا",
+        "تحليلات أساسية",
+        "أكواد QR"
+      ]
+    },
+    "pro": {
+      "title": "احترافي",
+      "badge": "الأكثر شيوعًا",
+      "description": "للشركات النامية",
+      "price": "29",
+      "cta": "قريبا",
+      "features": [
+        "روابط غير محدودة",
+        "تحليلات متقدمة",
+        "روابط مخصصة",
+        "حماية بكلمة مرور",
+        "انتهاء صلاحية الروابط"
+      ]
+    },
+    "enterprise": {
+      "title": "مؤسسات",
+      "description": "للمؤسسات الكبيرة",
+      "price": "99",
+      "cta": "اتصل بالمبيعات",
+      "features": [
+        "كل ما في Pro",
+        "نطاق مخصص",
+        "الوصول إلى API",
+        "دعم أولوية",
+        "تعاون الفريق"
+      ]
+    }
+  },
+  "testimonials": {
+    "title": "موثوق به من الآلاف",
+    "items": [
+      {
+        "quote": "Shortly حوّل كيف ندير حملاتنا التسويقية. التحليلات رائعة!",
+        "author": "سارة جونسون",
+        "role": "مديرة التسويق، TechCorp"
+      },
+      {
+        "quote": "ميزة رمز QR مثالية لحملاتنا خارج الإنترنت. سهلة الاستخدام وموثوقة جدًا.",
+        "author": "مايكل تشين",
+        "role": "الرئيس التنفيذي، StartupXYZ"
+      },
+      {
+        "quote": "أفضل أداة اختصار روابط استخدمناها. ميزة الحماية بكلمة مرور غيّرت قواعد اللعبة.",
+        "author": "إميلي رودريجيز",
+        "role": "مدير المنتج، SaasCo"
+      }
+    ]
+  },
+  "auth": {
+    "signIn": "سجّل الدخول إلى حسابك",
+    "signUp": "أنشئ حسابك",
+    "signInButton": "تسجيل الدخول",
+    "signUpButton": "إنشاء حساب",
+    "createAccount": "إنشاء حساب جديد",
+    "createAccountTitle": "أنشئ حسابك",
+    "signInExisting": "تسجيل الدخول إلى حسابك الموجود",
+    "email": "عنوان البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "name": "الاسم",
+    "or": "أو"
+  },
+  "errors": {
+    "invalidCredentials": "بريد إلكتروني أو كلمة مرور غير صالحة",
+    "generic": "حدث خطأ. يرجى المحاولة مرة أخرى."
+  },
+  "dashboard": {
+    "title": "لوحة التحكم",
+    "createNewLink": "إنشاء رابط جديد",
+    "totalLinks": "إجمالي الروابط",
+    "totalClicks": "إجمالي النقرات",
+    "last7Days": "آخر 7 أيام",
+    "activeShortUrls": "روابط نشطة مختصرة",
+    "allTimeVisits": "زيارات على مدى الوقت",
+    "avgClicksPerLink": "متوسط {avgClicks} نقرة/رابط",
+    "noLinksYet": "لم يتم إنشاء روابط بعد",
+    "noLinksDescription": "أنشئ رابطك المختصر الأول للبدء في التحليلات والتتبع.",
+    "noLinksFound": "لم يتم العثور على روابط",
+    "noLinksFoundDescription": "حاول تعديل البحث أو الفلاتر للعثور على ما تبحث عنه.",
+    "clearFilters": "مسح الفلاتر",
+    "searchLinks": "البحث عن روابط...",
+    "sortBy": "ترتيب حسب",
+    "newestFirst": "الأحدث أولاً",
+    "oldestFirst": "الأقدم أولاً",
+    "mostClicks": "الأكثر نقرات",
+    "deleteSelected": "حذف {count} محددة",
+    "page": "صفحة {current} من {total}"
+  },
+  "link": {
+    "createTitle": "إنشاء رابط",
+    "editTitle": "تعديل رابط",
+    "createDescription": "أدخل عنوان URL الوجهة وخصص رابطك المختصر.",
+    "editDescription": "تحديث عنوان URL الوجهة أو الكلمة المخصصة.",
+    "linkTitle": "عنوان الرابط",
+    "linkTitleRequired": "العنوان مطلوب",
+    "linkTitlePlaceholder": "حملتي التسويقية",
+    "linkTitleHelp": "أعط رابطك اسمًا لا يُنسى",
+    "destinationUrl": "عنوان URL الوجهة",
+    "destinationUrlRequired": "عنوان URL الوجهة مطلوب",
+    "destinationUrlInvalid": "يرجى إدخال عنوان URL صالح (مثل: https://example.com)",
+    "destinationUrlPlaceholder": "https://example.com/your-long-url",
+    "customSlug": "كلمة مخصصة",
+    "customSlugOptional": "(اختياري)",
+    "customSlugRequired": "(مطلوب)",
+    "customSlugPlaceholder": "رابطي-المخصص",
+    "customSlugHelp": "اترك فارغًا للحصول على كلمة تلقائية",
+    "customSlugCurrent": "الحالي: /{slug}",
+    "customSlugInvalid": "يمكن أن تحتوي الكلمة على أحرف وأرقام وشرطات وشرطات سفلية فقط",
+    "showAdvanced": "إظهار الخيارات المتقدمة",
+    "expirationDate": "تاريخ الانتهاء",
+    "expirationDateHelp": "سينتهي الرابط بعد هذا التاريخ",
+    "expirationDateInvalid": "يجب أن يكون تاريخ الانتهاء في المستقبل",
+    "passwordProtection": "حماية بكلمة مرور",
+    "passwordProtectionHelp": "طلب كلمة مرور للوصول إلى الرابط",
+    "passwordPlaceholder": "أدخل كلمة المرور",
+    "maxClicks": "الحد الأقصى للنقرات",
+    "maxClicksHelp": "تعطيل الرابط بعد الوصول إلى هذا الحد",
+    "maxClicksPlaceholder": "100",
+    "maxClicksInvalid": "يجب أن يكون الحد الأقصى للنقرات 1 على الأقل",
+    "creating": "جاري الإنشاء...",
+    "updating": "جاري التحديث...",
+    "createLink": "إنشاء رابط",
+    "updateLink": "تحديث رابط",
+    "deleteLink": "حذف رابط",
+    "deleteConfirm": "هل أنت متأكد أنك تريد حذف هذا الرابط؟",
+    "deleteBulkConfirm": "حذف {count} روابط محددة؟",
+    "linkCreated": "تم إنشاء الرابط بنجاح!",
+    "linkCreatedDescription": "رابطك المختصر: {url}",
+    "linkUpdated": "تم تحديث الرابط بنجاح",
+    "linkDeleted": "تم حذف الرابط بنجاح",
+    "linksDeleted": "تم حذف {count} روابط",
+    "linkCreateFailed": "فشل إنشاء الرابط",
+    "linkUpdateFailed": "فشل تحديث الرابط",
+    "linkDeleteFailed": "فشل حذف الرابط",
+    "linksCopied": "تم نسخ الرابط إلى الحافظة!",
+    "visitLink": "زيارة الرابط",
+    "viewAnalytics": "عرض التحليلات",
+    "qrCode": "رمز QR",
+    "qrCodeTitle": "رمز QR لـ /{slug}",
+    "qrCodeDescription": "امسح للزيارة: {url}",
+    "copyToClipboard": "نسخ إلى الحافظة",
+    "protected": "محمي",
+    "expires": "ينتهي {date}",
+    "exp": "ينتهي {date}",
+    "clicksLimit": "{current}/{max} نقرات",
+    "analyticsFor": "تحليلات لـ /{slug}"
+  },
+  "password": {
+    "protected": "محمي بكلمة مرور",
+    "addProtection": "إضافة حماية بكلمة مرور",
+    "removeProtection": "إزالة الحماية بكلمة المرور",
+    "updateProtection": "تحديث كلمة المرور",
+    "currentlyProtected": "هذا الرابط محمي حاليًا بكلمة مرور.",
+    "newPassword": "كلمة مرور جديدة",
+    "enterPassword": "أدخل كلمة المرور",
+    "enterNewPassword": "أدخل كلمة مرور جديدة",
+    "updatePasswordHelp": "أدخل كلمة مرور جديدة لتحديث الحماية",
+    "addPasswordHelp": "حدد كلمة مرور لحماية هذا الرابط",
+    "removePassword": "إزالة كلمة المرور",
+    "addPassword": "إضافة كلمة مرور",
+    "updatePassword": "تحديث كلمة المرور",
+    "saving": "جاري الحفظ...",
+    "protectionAdded": "تم تحديث الحماية بكلمة المرور",
+    "protectionRemoved": "تم إزالة الحماية بكلمة المرور",
+    "updateFailed": "فشل تحديث الرابط",
+    "removeFailed": "فشل إزالة كلمة المرور"
+  },
+  "analytics": {
+    "title": "التحليلات",
+    "totalVisits": "إجمالي الزيارات",
+    "uniqueVisitors": "زوار فريدون",
+    "avgPerDay": "متوسط يومي",
+    "topCountry": "أعلى دولة",
+    "last7Days": "آخر 7 أيام",
+    "last30Days": "آخر 30 يومًا",
+    "allTime": "كل الأوقات",
+    "estimatedUnique": "تقديري فريد",
+    "dailyAverage": "متوسط يومي",
+    "visits": "زيارات",
+    "visitsOverTime": "الزيارات عبر الوقت",
+    "devices": "الأجهزة",
+    "topBrowsers": "أعلى المتصفحات",
+    "topReferrers": "أعلى المُحيلين",
+    "geoDistribution": "التوزيع الجغرافي",
+    "recentVisits": "الزيارات الأخيرة",
+    "timestamp": "الطابع الزمني",
+    "device": "الجهاز",
+    "browser": "المتصفح",
+    "country": "الدولة",
+    "referrer": "المُحيل",
+    "noVisitsYet": "لا توجد زيارات بعد",
+    "showing": "عرض {from} إلى {to} من {total} زيارات",
+    "exportCsv": "تصدير CSV",
+    "selectTimeRange": "اختر النطاق الزمني",
+    "direct": "مباشر",
+    "unknown": "غير معروف",
+    "linkNotFound": "الرابط غير موجود",
+    "linkNotFoundDescription": "هذا الرابط غير موجود أو ليس لديك حق الوصول إليه.",
+    "naCountry": "غير متوفر"
+  }
+}
